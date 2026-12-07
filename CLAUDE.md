@@ -32,3 +32,7 @@ Page-specific CSS sections in `style.css` are clearly demarcated by comment bann
 - Don't introduce a build tool, bundler, or templating engine for "DRY"-ing the duplicated header/footer — the site is intentionally hand-edited static HTML. If the duplication becomes painful, raise it with the user before changing the architecture.
 - Don't add JavaScript frameworks or dependencies. The only inline JS is the portrait `onerror` fallback.
 - Don't rename `assets/cv.pdf` — it's linked from `cv.html` as the downloadable CV.
+
+## Downloadable CV
+
+`assets/cv.pdf` is generated from `cv-source/cv.tex` (pdfLaTeX, Latin Modern; no extra packages beyond standard TeX Live). To update: edit the `.tex`, run `pdflatex cv.tex` inside `cv-source/`, and copy the resulting `cv.pdf` over `assets/cv.pdf`. Keep content in sync with `cv.html`.

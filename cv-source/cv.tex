@@ -1,0 +1,123 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[top=0.6in,bottom=0.6in,left=0.8in,right=0.8in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{navy}{HTML}{14497E}
+\definecolor{grey}{HTML}{666666}
+\hypersetup{colorlinks=true,urlcolor=navy,linkcolor=navy}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\titleformat{\section}{\color{navy}\large\bfseries\scshape}{}{0pt}{}[\vspace{-0.45em}\color{navy}\rule{\linewidth}{0.6pt}]
+\titlespacing*{\section}{0pt}{0.9em}{0.5em}
+
+\setlist[itemize]{leftmargin=1.2em,itemsep=0.15em,topsep=0.2em,parsep=0pt}
+
+% \entry{date}{title}{organisation / detail}
+\newcommand{\entry}[3]{%
+  \par\vspace{0.55em}\noindent{\bfseries #2}\hfill{\color{grey}\small #1}\\
+  {\color{navy}\itshape #3}\par\vspace{0.1em}}
+
+% \paper{year}{title}{coauthors}{status/link}
+\newcommand{\paper}[4]{%
+  \par\vspace{0.5em}\noindent\begin{tabular}{@{}p{0.5in}@{}p{\dimexpr\linewidth-0.5in\relax}@{}}
+  {\color{grey}\small #1} & {\bfseries #2}\newline {\small\color{grey}with #3}\newline {\small #4}
+  \end{tabular}\par}
+
+\begin{document}
+
+% ---------- Header ----------
+{\color{navy}\fontsize{26}{28}\selectfont\bfseries Louise Bernard}\par
+\vspace{0.2em}
+{\color{grey}\itshape Senior Data Scientist \& Economist \textbar{} Causal Inference \& Field Experiments}\par
+\vspace{0.3em}
+{\small\color{grey}London, UK \ $\bullet$\  \href{mailto:louise.bernard01@gmail.com}{louise.bernard01@gmail.com} \ $\bullet$\ 
+\href{https://www.linkedin.com/in/bernardlouise/}{linkedin.com/in/bernardlouise} \ $\bullet$\ 
+\href{https://scholar.google.co.uk/citations?user=Sn6xR_sAAAAJ}{Google Scholar}}\par
+\vspace{0.2em}\rule{\linewidth}{0.3pt}
+
+% ---------- Profile ----------
+\section{Profile}
+Senior data scientist and economist in energy. My research uses large-scale experiments to study how prices, technology and policy shape household electricity demand and adoption of new technology.
+
+\vspace{0.3em}
+{\bfseries Research interests:} energy and environmental economics, field experiments, demand-side flexibility, causal inference, urban economics.
+
+% ---------- Education ----------
+\section{Education}
+\entry{}{PhD in Urban Economics}{London School of Economics}
+\entry{}{MSc in Economics, Real Estate \& Finance}{London School of Economics}
+\entry{}{Master in Public Administration (MPA)}{London School of Economics}
+\entry{}{BA in Political Science}{Sciences Po Paris}
+
+% ---------- Research ----------
+\section{Working Papers}
+
+\paper{2026}{Critical Peak Rewards: Evidence from a Nationwide Demand Response Program}{Robert D. Metcalfe and Andrew Schein}{\href{https://www.nber.org/papers/w35485}{NBER Working Paper No.\ 35485}}
+
+\paper{2025}{The Impact of Dynamic Prices on Electric Vehicle Public Charging Demand: Evidence from a Nationwide Natural Field Experiment}{Andy Hackett, Robert D. Metcalfe, Luca Panzone and Andrew Schein}{\href{https://www.nber.org/papers/w34600}{NBER Working Paper No.\ 34600}}
+
+\paper{2024}{Decarbonizing Heat: The Impact of Heat Pumps and a Time-of-Use Heat Pump Tariff on Energy Demand}{Andy Hackett, Robert D. Metcalfe and Andrew Schein}{\href{https://www.nber.org/papers/w33036}{NBER Working Paper No.\ 33036}; \emph{conditionally accepted, American Economic Journal: Economic Policy}}
+
+\paper{2023}{Nowhere Else to Go? Urbanisation and Flood Risks in China: The Role of Land Scarcity}{Paolo Avner, Jun Rentschler and Capucine Riom}{World Bank working paper}
+
+\paper{2021}{The Impact of Floods on Retrospective Voting in England}{Allan Beltran and Karlygash Kuralbayeva}{}
+
+% ---------- Teaching ----------
+\section{Teaching}
+\begin{minipage}{\linewidth}
+\begin{itemize}
+  \item {\bfseries Applied GIS}, London School of Economics, MSc in Geographic Data Science. Spatial workflows and applied machine-learning methods (regularised regression, tree-based models).
+  \item {\bfseries Spatial Econometrics}, London School of Economics, MSc level.
+  \item {\bfseries Applied Econometrics}, City, University of London, undergraduate.
+\end{itemize}
+\end{minipage}
+
+% ---------- Experience ----------
+\newpage
+\section{Professional Experience}
+
+\entry{Jan 2025 -- Present}{Senior Data Scientist \& Economist}{Centre for Net Zero (Octopus Energy Group), London}
+\begin{itemize}
+  \item Lead trial design and analysis across flexibility, EV charging and low-carbon technology programmes, in partnership with Octopus Energy teams who implement the trials.
+  \item Co-author of a dynamic-pricing field experiment with $\sim$110k EV charging users; findings informed Octopus Energy's launch of an equivalent product in the French market.
+  \item Co-author of the NBER working paper on critical peak rewards in a nationwide demand response programme.
+  \item Author CNZ policy briefs and technical reports targeted at UK system operators and regulators (NESO, Ofgem, DESNZ) on demand-side flexibility evidence.
+\end{itemize}
+
+\entry{Jul 2023 -- Dec 2024}{Data Scientist}{Centre for Net Zero (Octopus Energy Group), London}
+\begin{itemize}
+  \item Analysed the Demand Flexibility Service (implemented by Octopus Energy), one of the largest domestic demand flexibility programmes to date, covering 2.7M customers and tens of millions of half-hourly smart meter observations.
+  \item Designed and analysed quasi-experimental and randomised trials on heat pumps and time-of-use tariffs, using staggered-adoption difference-in-differences on multi-year half-hourly smart meter panels.
+  \item Authored pre-analysis plan and power-calculation templates now used across the analyst team; built reusable R analysis pipelines for ongoing trial evaluations.
+\end{itemize}
+
+\entry{Jul 2022 -- Jul 2023}{Consultant}{World Bank, Global Facility for Disaster Reduction \& Recovery (GFDRR), London}
+\begin{itemize}
+  \item Co-authored research on land scarcity, urbanisation and flood risk using causal inference and spatial econometric methods on large geospatial and administrative datasets.
+  \item Awarded the World Bank Sustainable Development Fellowship.
+\end{itemize}
+
+% ---------- Affiliations ----------
+\section{Affiliations}
+\entry{2025 -- Present}{Member, Evaluation \& Trial Advice Panel (ETAP)}{UK Cabinet Office}
+\begin{itemize}
+  \item Technical advice on evaluation methods to UK government departments.
+\end{itemize}
+
+% ---------- Skills ----------
+\section{Methods, Tools \& Languages}
+\vspace{-0.2em}
+{\bfseries Tools:} R, Python, SQL, Stata, Git, Databricks / PySpark.\par
+\vspace{0.3em}
+{\bfseries Languages:} French (native), English (fluent), Mandarin and German (basic).
+
+\end{document}
